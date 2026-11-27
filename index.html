@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soundcore Liberty 4 NC vs Anker Soundcore R50i NC (2026) — Interactive ANC &amp; 8-Band EQ Benchmark | CairoVolt Lab</title>
+  <meta name="description" content="Interactive 2026 acoustic benchmark and calibrated 8-band Soundcore App EQ profiles comparing Soundcore Liberty 4 NC and Anker Soundcore R50i NC by CairoVolt Audio Lab.">
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:920px;margin:0 auto;padding:32px 20px;background:#0f172a;color:#e2e8f0;line-height:1.65;}
+    h1,h2{color:#38bdf8;} a{color:#38bdf8;font-weight:600;}
+    .card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:20px;margin:20px 0;}
+    table{width:100%;border-collapse:collapse;margin:16px 0;}
+    th,td{padding:10px 12px;border-bottom:1px solid #334155;text-align:left;}
+    th{background:#0284c7;color:#fff;}
+    .eq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px;}
+    .eq-box{background:#0f172a;border:1px solid #334155;border-radius:8px;padding:10px;text-align:center;}
+    button{background:#0284c7;color:#fff;border:none;padding:10px 16px;border-radius:8px;cursor:pointer;font-weight:700;margin-right:8px;}
+    button:hover{background:#0369a1;}
+  </style>
+</head>
+<body>
+  <h1>Soundcore Liberty 4 NC vs Anker Soundcore R50i NC (2026 Lab Benchmark)</h1>
+  <p>Open-access acoustic comparison and 8-band EQ preset viewer by <strong>CairoVolt Audio Engineering Lab</strong> (Cairo, Egypt | info@cairovolt.com | +20 155 824 5974).</p>
+
+  <div class="card">
+    <h2>Verified Product Specifications &amp; Reference Pages</h2>
+    <ul>
+      <li><a href="https://cairovolt.com/en/soundcore/audio/soundcore-liberty-4-nc">Soundcore Liberty 4 NC — Full Specifications, Adaptive ANC 2.0 &amp; LDAC Guide</a></li>
+      <li><a href="https://cairovolt.com/en/soundcore/audio/anker-soundcore-r50i-nc">Anker Soundcore R50i NC — Full Specifications, 42dB ANC &amp; Phone Stand Case Guide</a></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Core Engineering Matrix</h2>
+    <table>
+      <tr><th>Metric</th><th>Soundcore Liberty 4 NC</th><th>Anker Soundcore R50i NC</th></tr>
+      <tr><td>Noise Cancellation</td><td>Adaptive ANC 2.0 (up to 98.5%)</td><td>42dB Adaptive ANC</td></tr>
+      <tr><td>Bluetooth Codecs</td><td>Sony LDAC (990 kbps), AAC, SBC</td><td>AAC, SBC</td></tr>
+      <tr><td>Driver Size</td><td>11mm Custom-Tuned</td><td>10mm BassUp</td></tr>
+      <tr><td>Battery (ANC Off / On)</td><td>10h/50h · 8h/40h</td><td>10h/45h · 7h/30h</td></tr>
+      <tr><td>Case &amp; Ingress Rating</td><td>Qi Wireless Charging · IPX4</td><td>Built-in 2-in-1 Phone Stand · IP54</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Interactive 8-Band Soundcore App EQ Viewer</h2>
+    <button onclick="showEQ('l4')">Liberty 4 NC Vocal Reference</button>
+    <button onclick="showEQ('r50')">R50i NC Clean Daily</button>
+    <div id="eq" class="eq-grid"></div>
+  </div>
+
+  <script>
+    const presets = {
+      l4: {'100Hz':'-1.5 dB','200Hz':'-1.0 dB','400Hz':'+0.5 dB','800Hz':'+1.0 dB','1.6kHz':'+1.5 dB','3.2kHz':'+1.0 dB','6.4kHz':'-1.0 dB','12.8kHz':'+0.5 dB'},
+      r50: {'100Hz':'-2.0 dB','200Hz':'-1.0 dB','400Hz':'+0.5 dB','800Hz':'+1.5 dB','1.6kHz':'+1.5 dB','3.2kHz':'+1.0 dB','6.4kHz':'0.0 dB','12.8kHz':'+0.5 dB'}
+    };
+    function showEQ(k){
+      document.getElementById('eq').innerHTML = Object.entries(presets[k]).map(([f,v])=>'<div class="eq-box"><strong>'+f+'</strong><br>'+v+'</div>').join('');
+    }
+    showEQ('l4');
+  </script>
+</body>
+</html>
