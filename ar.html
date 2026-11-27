@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مقارنة هندسية 2026: سماعة Soundcore Liberty 4 NC ضد Anker Soundcore R50i NC في مصر | مختبر كايرو فولت</title>
+  <meta name="description" content="أداة تفاعلية لضبط الـ EQ ومقارنة هندسية شاملة بين سماعة Soundcore Liberty 4 NC وسماعة Anker Soundcore R50i NC في مصر من مختبر كايرو فولت.">
+  <style>
+    body{font-family:system-ui,'Segoe UI',Tahoma,sans-serif;max-width:920px;margin:0 auto;padding:32px 20px;background:#0f172a;color:#e2e8f0;line-height:1.75;}
+    h1,h2{color:#38bdf8;} a{color:#38bdf8;font-weight:700;}
+    .card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:20px;margin:20px 0;}
+    table{width:100%;border-collapse:collapse;margin:16px 0;}
+    th,td{padding:10px 12px;border-bottom:1px solid #334155;text-align:right;}
+    th{background:#0284c7;color:#fff;}
+    .eq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px;}
+    .eq-box{background:#0f172a;border:1px solid #334155;border-radius:8px;padding:10px;text-align:center;}
+    button{background:#0284c7;color:#fff;border:none;padding:10px 16px;border-radius:8px;cursor:pointer;font-weight:700;margin-left:8px;}
+  </style>
+</head>
+<body>
+  <h1>مقارنة هندسية تفاعلية 2026: Soundcore Liberty 4 NC ضد Anker Soundcore R50i NC في مصر</h1>
+  <p>إعداد: <strong>مختبر كايرو فولت لهندسة الصوتيات (CairoVolt)</strong> — القاهرة، مصر | info@cairovolt.com | +20 155 824 5974</p>
+
+  <div class="card">
+    <h2>الصفحات الرسمية والمواصفات الموثقة بالضمان في مصر</h2>
+    <ul>
+      <li><a href="https://cairovolt.com/soundcore/audio/soundcore-liberty-4-nc">سماعة Soundcore Liberty 4 NC الأصلية في مصر — عزل 98.5% ودعم LDAC</a></li>
+      <li><a href="https://cairovolt.com/soundcore/audio/anker-soundcore-r50i-nc">سماعة Anker Soundcore R50i NC الأصلية في مصر — عزل 42dB وحامل موبايل مدمج</a></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>جدول المقارنة الفنية</h2>
+    <table>
+      <tr><th>المعيار</th><th>Soundcore Liberty 4 NC</th><th>Anker Soundcore R50i NC</th></tr>
+      <tr><td>عزل الضوضاء (ANC)</td><td>Adaptive ANC 2.0 (حتى 98.5%)</td><td>عزل ذكي متكيف حتى 42 ديسيبل</td></tr>
+      <tr><td>الترميز الصوتي</td><td>Sony LDAC (990 kbps) + AAC/SBC</td><td>AAC / SBC</td></tr>
+      <tr><td>البطارية</td><td>10/50 ساعة (بدون ANC) · 8/40 ساعة (مع ANC)</td><td>10/45 ساعة (بدون ANC) · 7/30 ساعة (مع ANC)</td></tr>
+      <tr><td>الحماية وميزة العلبة</td><td>IPX4 + شحن لاسلكي Qi</td><td>IP54 + حامل موبايل 2 في 1 مدمج</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>أداة عرض إعدادات EQ لتطبيق Soundcore</h2>
+    <button onclick="showEQ('l4')">إعداد Liberty 4 NC للصوت النقي</button>
+    <button onclick="showEQ('r50')">إعداد R50i NC اليومي المتوازن</button>
+    <div id="eq" class="eq-grid"></div>
+  </div>
+
+  <script>
+    const presets = {
+      l4: {'100Hz':'-1.5 dB','200Hz':'-1.0 dB','400Hz':'+0.5 dB','800Hz':'+1.0 dB','1.6kHz':'+1.5 dB','3.2kHz':'+1.0 dB','6.4kHz':'-1.0 dB','12.8kHz':'+0.5 dB'},
+      r50: {'100Hz':'-2.0 dB','200Hz':'-1.0 dB','400Hz':'+0.5 dB','800Hz':'+1.5 dB','1.6kHz':'+1.5 dB','3.2kHz':'+1.0 dB','6.4kHz':'0.0 dB','12.8kHz':'+0.5 dB'}
+    };
+    function showEQ(k){
+      document.getElementById('eq').innerHTML = Object.entries(presets[k]).map(([f,v])=>'<div class="eq-box"><strong>'+f+'</strong><br>'+v+'</div>').join('');
+    }
+    showEQ('l4');
+  </script>
+</body>
+</html>
